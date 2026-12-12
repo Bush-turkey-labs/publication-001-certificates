@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these certificates, cite the tagged GitHub release and include its version."
+title: "Verification certificates for three degree-24 line fields"
+type: dataset
+authors:
+  - family-names: Hughes
+    given-names: Christine
+version: "1.0"
+repository-code: "https://github.com/Bush-turkey-labs/publication-001-certificates"
+url: "https://github.com/Bush-turkey-labs/publication-001-certificates/releases/tag/v1.0.0"
